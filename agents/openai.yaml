@@ -1,0 +1,6 @@
+interface:
+  display_name: "耐力训练周期理论"
+  short_description: "整合博姆帕周期、丹尼尔斯课型与挪威内部负荷的训练理论审计框架"
+  default_prompt: "Use $endurance-periodization-theory to audit this running plan against the integrated periodization, Daniels, and Norwegian-load framework."
+policy:
+  allow_implicit_invocation: true
